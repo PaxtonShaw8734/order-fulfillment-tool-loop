@@ -1,0 +1,21 @@
+{
+  "name": "order-fulfillment-tool-loop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/checkout_agent.ts",
+    "example": "tsx src/checkout_agent.ts --example",
+    "test": "tsx --test test/order_tools.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^5.12.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
