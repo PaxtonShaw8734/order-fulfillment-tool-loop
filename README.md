@@ -1,6 +1,6 @@
 # Automate an order with a tool-calling loop
 
-**Decision:** the model decides the next action, but checkout, fulfillment, receipt, and customer-update rules live in deterministic TypeScript tools. The model orchestrates; it cannot invent a state transition.
+**Decision:** keep the model responsible for choosing the next action, but keep checkout, fulfillment, receipt, and customer-update rules inside deterministic TypeScript tools. The model can orchestrate the work; it cannot invent a state transition.
 
 The runnable service uses the official OpenAI client with Infrai's OpenAI-compatible `baseURL`, so one `INFRAI_API_KEY` reaches the model while the application keeps familiar typed tool-call objects. Start with the working path:
 
@@ -54,7 +54,7 @@ MIT
 
 ## Setting up for real use: Order Fulfillment Tool Loop
 
-The code stays simple on purpose. Here is what to set up before going live. The details below apply to Order Fulfillment Tool Loop.
+The code stays simple on purpose — here's what to set up before going live: The details below apply to Order Fulfillment Tool Loop.
 
 **Account & key**
 
